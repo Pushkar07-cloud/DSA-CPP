@@ -9,6 +9,7 @@ My Leetcode and Codechef submissions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
 | [0485-max-consecutive-ones](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0485-max-consecutive-ones) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -23,6 +24,7 @@ My Leetcode and Codechef submissions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -40,4 +42,12 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
