@@ -7,6 +7,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0283-move-zeroes) |
@@ -50,6 +51,7 @@ My Leetcode and Codechef submissions
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
