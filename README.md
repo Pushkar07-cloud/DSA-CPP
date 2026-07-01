@@ -6,6 +6,7 @@ My Leetcode and Codechef submissions
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
@@ -65,6 +66,7 @@ My Leetcode and Codechef submissions
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 ## Counting
