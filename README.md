@@ -26,6 +26,7 @@ My Leetcode and Codechef submissions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0007-reverse-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Two Pointers
 |  |
