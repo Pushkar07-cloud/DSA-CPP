@@ -10,6 +10,7 @@ My Leetcode and Codechef submissions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
+| [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0136-single-number) |
@@ -30,6 +31,7 @@ My Leetcode and Codechef submissions
 | ------- |
 | [0007-reverse-integer](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
