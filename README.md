@@ -92,12 +92,14 @@ My Leetcode and Codechef submissions
 | [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
+| [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Simulation
 |  |
@@ -108,6 +110,7 @@ My Leetcode and Codechef submissions
 | ------- |
 | [0125-valid-palindrome](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
 ## Dynamic Programming
 |  |
 | ------- |
