@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool check(vector<int>& nums) {
-        int count =0;
+        int count =0;       //counting bad pairs like their should be only one bad pair or none 
        int n=nums.size();
        for(int i=1;i<nums.size();i++){
         if(nums[i-1] > nums[i]){
@@ -19,7 +19,7 @@ public:
     };
 
 
-// class Solution {
+// class Solution {                this is whole reverse we find the good pairs and then check that we should have either n number of good pairs or n-1 good pairs as one bad pair is accepted
 // public:
 //     bool check(vector<int>& nums) {
 //        int count =0;
