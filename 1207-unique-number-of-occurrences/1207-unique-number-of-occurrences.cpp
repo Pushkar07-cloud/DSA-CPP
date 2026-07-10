@@ -7,7 +7,7 @@ public:
         }
         set<int> s;
     for(auto it : mpp){
-        if(s.find(it.second)!= s.end()){
+        if(s.count(it.second)){
         return false;
         }
         s.insert(it.second);
