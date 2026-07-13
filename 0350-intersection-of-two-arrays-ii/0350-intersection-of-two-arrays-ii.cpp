@@ -12,7 +12,7 @@ public:
                 mp[it]--;
         }
         }
-    return vector<int>(ans.begin(),ans.end());}
+    return ans;}
 };
 
 // class Solution {
