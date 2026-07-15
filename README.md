@@ -20,6 +20,7 @@ My Leetcode and Codechef submissions
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
@@ -42,6 +43,7 @@ My Leetcode and Codechef submissions
 | [0009-palindrome-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -65,6 +67,7 @@ My Leetcode and Codechef submissions
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -93,6 +96,7 @@ My Leetcode and Codechef submissions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -100,6 +104,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -109,6 +114,7 @@ My Leetcode and Codechef submissions
 | [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
