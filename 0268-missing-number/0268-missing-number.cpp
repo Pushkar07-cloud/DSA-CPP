@@ -1,16 +1,27 @@
 class Solution {
 public:
     int missingNumber(vector<int>& nums) {
-        int n = nums.size();
-        int actual =0;
-        int needed = (n*(n+1))/2;
+        int ans = nums.size();
         for(int i=0;i<nums.size();i++){
-            actual += nums[i];
+            ans ^= i;
+            ans ^= nums[i];
         }
-    return needed-actual;}
+    return ans;}
 };
 
-// class Solution {
+// class Solution {         Better Approach
+// public:
+//     int missingNumber(vector<int>& nums) {
+//         int n = nums.size();
+//         int actual =0;
+//         int needed = (n*(n+1))/2;
+//         for(int i=0;i<nums.size();i++){
+//             actual += nums[i];
+//         }
+//     return needed-actual;}
+// };
+
+// class Solution {            Brute Approach
 // public:
 //     int missingNumber(vector<int>& nums) {
 //         sort(nums.begin(),nums.end());
