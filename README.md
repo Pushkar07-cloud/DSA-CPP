@@ -29,6 +29,7 @@ My Leetcode and Codechef submissions
 | [0485-max-consecutive-ones](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0495-teemo-attacking) |
 | [0506-relative-ranks](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0506-relative-ranks) |
+| [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
@@ -118,6 +119,7 @@ My Leetcode and Codechef submissions
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
+| [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -173,4 +175,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
