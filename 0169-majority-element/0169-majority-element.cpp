@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int majorityElement(vector<int>& nums) {
+    int majorityElement(vector<int>& nums) {          // de moorve vooting algo 
         int n = nums.size();
         int count =0;
         int element;
@@ -16,7 +16,7 @@ public:
                 count--;
             }
         }
-        int cnt1 = 0;
+        int cnt1 = 0;           //verifying the element ki woh sahi hai ya nhi 
         for(int i=0;i<n;i++){
             if(nums[i] == element){
                 cnt1++;
