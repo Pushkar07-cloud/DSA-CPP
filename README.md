@@ -10,6 +10,7 @@ My Leetcode and Codechef submissions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
+| [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -83,6 +84,7 @@ My Leetcode and Codechef submissions
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
@@ -152,6 +154,7 @@ My Leetcode and Codechef submissions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 ## Recursion
