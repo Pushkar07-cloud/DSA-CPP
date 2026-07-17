@@ -5,8 +5,8 @@ public:
        int sell = 0;
        int maxprofit = 0;
        for(int i =1;i<prices.size();i++){
-        buy = min(buy,prices[i]);
         maxprofit = max(maxprofit,prices[i]-buy);
+        buy = min(buy,prices[i]);
        } 
     return maxprofit;}
 };
