@@ -8,9 +8,9 @@ public:
             mp[it]++;
         }
         for(int i=0;i<nums.size();i++){
-            if(mp[nums[i]]>nby2) maj=nums[i];
+            if(mp[nums[i]]>nby2) return nums[i];
         }
-    return maj;}
+    return -1;}
 };
 
 // class Solution {
