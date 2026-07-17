@@ -1,3 +1,24 @@
+// class Solution {
+// public:
+//     vector<int> twoSum(vector<int>& nums, int target) {
+//         sort(nums.begin(),nums.end());
+//         int n=nums.size();
+//         int right = n-1;
+//         int left = 0;
+//         while(left<right){
+//             int sum=(nums[left]+nums[right]);
+//             if(sum == target){
+//                 return {left,right};
+//             }
+//             else if(sum < target){
+//                 left++;
+//             }
+//             else{
+//                 right--;
+//             }
+//         }
+//     return {};}
+// };
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
