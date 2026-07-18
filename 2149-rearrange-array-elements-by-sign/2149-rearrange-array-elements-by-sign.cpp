@@ -1,43 +1,22 @@
 class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
-        vector<int> ans(nums.size());
-
-        int p = 0, n = 1;
-
-        for (int x : nums) {
-            if (x > 0) {
-                ans[p] = x;
-                p += 2;
-            } else {
-                ans[n] = x;
-                n += 2;
+        int n = nums.size();
+        int pos = 0;
+        int neg = 1;
+        vector<int> ans(n);
+        for(int i = 0;i < n;i++){
+            if(nums[i] > 0){
+                ans[pos] = nums[i];
+                pos += 2;
+            }
+            else{
+                ans[neg] = nums[i];
+                neg += 2;
             }
         }
-
-        return ans;
-    }
+    return ans;}
 };
-
-// class Solution {
-// public:
-//     vector<int> rearrangeArray(vector<int>& nums) {
-//         int n = nums.size();
-//         int pos = 0;
-//         int neg = 1;
-//         vector<int> ans(n);
-//         for(int i = 0;i < n;i++){
-//             if(nums[i] > 0){
-//                 ans[pos] = nums[i];
-//                 pos += 2;
-//             }
-//             else{
-//                 ans[neg] = nums[i];
-//                 neg += 2;
-//             }
-//         }
-//     return ans;}
-// };
 
 // class Solution {
 // public:
