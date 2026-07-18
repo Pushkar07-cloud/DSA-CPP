@@ -1,20 +1,21 @@
 class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
-        int n = nums.size();
-        int i=0, j=1;
-        vector<int> res(n);
-        for(int k=0; k<n; k++) {
-            if(nums[k] > 0) {
-                res[i] = nums[k];
-                i += 2;
+        vector<int> ans(nums.size());
+
+        int p = 0, n = 1;
+
+        for (int x : nums) {
+            if (x > 0) {
+                ans[p] = x;
+                p += 2;
             } else {
-                res[j] = nums[k];
-                j += 2;
+                ans[n] = x;
+                n += 2;
             }
         }
 
-        return res;
+        return ans;
     }
 };
 
