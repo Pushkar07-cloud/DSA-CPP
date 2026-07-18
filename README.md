@@ -33,6 +33,7 @@ My Leetcode and Codechef submissions
 | [0506-relative-ranks](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0506-relative-ranks) |
 | [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
+| [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -66,6 +67,7 @@ My Leetcode and Codechef submissions
 | [0344-reverse-string](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
@@ -80,6 +82,7 @@ My Leetcode and Codechef submissions
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0506-relative-ranks](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
+| [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
