@@ -15,6 +15,7 @@ My Leetcode and Codechef submissions
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -128,6 +129,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
+| [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0229-majority-element-ii) |
@@ -202,4 +204,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
