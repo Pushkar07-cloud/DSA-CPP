@@ -1,4 +1,4 @@
-class Solution {
+class Solution {                //better approach
 public:
     bool isHappy(int n) {
 
