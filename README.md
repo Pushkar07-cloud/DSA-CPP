@@ -53,6 +53,7 @@ My Leetcode and Codechef submissions
 | [0009-palindrome-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -67,6 +68,7 @@ My Leetcode and Codechef submissions
 | [0125-valid-palindrome](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0344-reverse-string) |
@@ -134,6 +136,7 @@ My Leetcode and Codechef submissions
 | [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0242-valid-anagram) |
