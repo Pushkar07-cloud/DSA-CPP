@@ -81,6 +81,7 @@ My Leetcode and Codechef submissions
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
@@ -135,6 +136,7 @@ My Leetcode and Codechef submissions
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -162,6 +164,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
 | [1108-defanging-an-ip-address](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1108-defanging-an-ip-address) |
