@@ -13,6 +13,7 @@ My Leetcode and Codechef submissions
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
@@ -129,6 +130,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0217-contains-duplicate) |
@@ -208,4 +210,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0128-longest-consecutive-sequence) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
