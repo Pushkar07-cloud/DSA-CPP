@@ -48,6 +48,7 @@ My Leetcode and Codechef submissions
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3861-minimum-capacity-box](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3861-minimum-capacity-box) |
 ## Math
 |  |
 | ------- |
