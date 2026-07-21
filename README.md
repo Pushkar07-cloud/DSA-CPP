@@ -45,6 +45,7 @@ My Leetcode and Codechef submissions
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Math
 |  |
@@ -58,6 +59,7 @@ My Leetcode and Codechef submissions
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 ## Two Pointers
 |  |
 | ------- |
@@ -148,6 +150,7 @@ My Leetcode and Codechef submissions
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Counting
 |  |
@@ -163,6 +166,7 @@ My Leetcode and Codechef submissions
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 ## String
 |  |
 | ------- |
