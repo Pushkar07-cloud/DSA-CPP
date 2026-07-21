@@ -44,6 +44,7 @@ My Leetcode and Codechef submissions
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
