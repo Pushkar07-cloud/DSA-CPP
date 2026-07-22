@@ -13,6 +13,7 @@ My Leetcode and Codechef submissions
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
@@ -167,6 +168,7 @@ My Leetcode and Codechef submissions
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0495-teemo-attacking) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -231,5 +233,6 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
