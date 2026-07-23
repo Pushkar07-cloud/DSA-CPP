@@ -2,24 +2,24 @@ class Solution {
 public:
     vector<int> pivotArray(vector<int>& nums, int pivot) {
         int n = nums.size();
-        vector<int> ans(n);
+        vector<int> answer(n);
         int left = 0;
         int right = n-1;
         for(int i=0;i<n;i++){
             if(nums[i] < pivot){
-                ans[left] = nums[i];
+                answer[left] = nums[i];
                 left++;
             }
             if(nums[n-1-i] > pivot){
-                ans[right] = nums[n-1-i];
+                answer[right] = nums[n-1-i];
                 right--;
             }
         }
         while(left <= right){
-            ans[left] = pivot;
+            answer[left] = pivot;
             left++;
         }
-    return ans;}
+    return answer;}
 };
 
 // class Solution {
