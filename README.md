@@ -46,6 +46,7 @@ My Leetcode and Codechef submissions
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
@@ -84,6 +85,7 @@ My Leetcode and Codechef submissions
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sorting
 |  |
 | ------- |
@@ -172,6 +174,7 @@ My Leetcode and Codechef submissions
 | [0495-teemo-attacking](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0495-teemo-attacking) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2161-partition-array-according-to-given-pivot](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2558-take-gifts-from-the-richest-pile) |
