@@ -12,6 +12,7 @@ My Leetcode and Codechef submissions
 | [0027-remove-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
@@ -75,6 +76,7 @@ My Leetcode and Codechef submissions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -192,6 +194,7 @@ My Leetcode and Codechef submissions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
@@ -241,4 +244,12 @@ My Leetcode and Codechef submissions
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
