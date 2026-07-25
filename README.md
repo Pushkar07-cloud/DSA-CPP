@@ -70,6 +70,7 @@ My Leetcode and Codechef submissions
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
+| [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
 |  |
 | ------- |
@@ -110,6 +111,7 @@ My Leetcode and Codechef submissions
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
 |  |
 | ------- |
