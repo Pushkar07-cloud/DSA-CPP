@@ -1,4 +1,4 @@
-class Solution {
+class Solution {        // optimal approach
 public:
     int maximumProduct(vector<int>& nums) {
         int maxi1 = INT_MIN;
@@ -31,7 +31,7 @@ public:
     }
 };
 
-// class Solution {
+// class Solution {      brute approach
 // public:
 //     int maximumProduct(vector<int>& nums) {
 //         sort(nums.begin(), nums.end());
