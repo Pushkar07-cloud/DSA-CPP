@@ -41,6 +41,7 @@ My Leetcode and Codechef submissions
 | [0560-subarray-sum-equals-k](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0704-binary-search) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
@@ -146,6 +147,7 @@ My Leetcode and Codechef submissions
 | [0287-find-the-duplicate-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
