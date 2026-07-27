@@ -55,6 +55,7 @@ My Leetcode and Codechef submissions
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3861-minimum-capacity-box](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3861-minimum-capacity-box) |
 ## Math
@@ -114,6 +115,7 @@ My Leetcode and Codechef submissions
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Divide and Conquer
 |  |
@@ -190,6 +192,7 @@ My Leetcode and Codechef submissions
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 ## String
 |  |
 | ------- |
@@ -222,6 +225,7 @@ My Leetcode and Codechef submissions
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 ## Merge Sort
 |  |
 | ------- |
