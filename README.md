@@ -45,6 +45,7 @@ My Leetcode and Codechef submissions
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
+| [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -192,6 +193,7 @@ My Leetcode and Codechef submissions
 | ------- |
 | [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0495-teemo-attacking](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0495-teemo-attacking) |
+| [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -267,6 +269,7 @@ My Leetcode and Codechef submissions
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0073-set-matrix-zeroes) |
+| [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 ## Stack
 |  |
 | ------- |
