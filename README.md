@@ -74,6 +74,7 @@ My Leetcode and Codechef submissions
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
@@ -278,4 +279,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
