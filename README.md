@@ -47,6 +47,7 @@ My Leetcode and Codechef submissions
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
 | [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
@@ -117,6 +118,7 @@ My Leetcode and Codechef submissions
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
+| [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
@@ -133,6 +135,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
+| [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2530-maximal-score-after-applying-k-operations) |
 ## Quickselect
@@ -219,6 +222,7 @@ My Leetcode and Codechef submissions
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
+| [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 ## Recursion
 |  |
 | ------- |
