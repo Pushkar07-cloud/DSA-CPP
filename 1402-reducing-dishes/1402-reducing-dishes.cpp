@@ -1,4 +1,4 @@
-class Solution {
+class Solution {        //optimal soltion
 public:
     int maxSatisfaction(vector<int>& satisfaction) {
         sort(satisfaction.begin(), satisfaction.end());
