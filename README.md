@@ -77,6 +77,7 @@ My Leetcode and Codechef submissions
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
 |  |
@@ -184,6 +185,7 @@ My Leetcode and Codechef submissions
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Counting
 |  |
 | ------- |
@@ -192,6 +194,7 @@ My Leetcode and Codechef submissions
 | [0383-ransom-note](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -215,6 +218,7 @@ My Leetcode and Codechef submissions
 | [0451-sort-characters-by-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0451-sort-characters-by-frequency) |
 | [1108-defanging-an-ip-address](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1108-defanging-an-ip-address) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -287,4 +291,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
+## Combinatorics
+|  |
+| ------- |
+| [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 <!---LeetCode Topics End-->
