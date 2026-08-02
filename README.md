@@ -42,6 +42,7 @@ My Leetcode and Codechef submissions
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0704-binary-search) |
+| [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
@@ -73,6 +74,7 @@ My Leetcode and Codechef submissions
 | [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
+| [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
@@ -234,6 +236,7 @@ My Leetcode and Codechef submissions
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
+| [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 ## Recursion
 |  |
@@ -303,4 +306,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
