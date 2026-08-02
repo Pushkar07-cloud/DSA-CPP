@@ -12,6 +12,7 @@ My Leetcode and Codechef submissions
 | [0027-remove-element](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0053-maximum-subarray) |
@@ -154,6 +155,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
