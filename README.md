@@ -63,6 +63,7 @@ My Leetcode and Codechef submissions
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3731-find-missing-elements](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3731-find-missing-elements) |
 | [3861-minimum-capacity-box](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3861-minimum-capacity-box) |
 ## Math
 |  |
@@ -131,6 +132,7 @@ My Leetcode and Codechef submissions
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
+| [3731-find-missing-elements](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -197,6 +199,7 @@ My Leetcode and Codechef submissions
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3731-find-missing-elements](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
 | ------- |
