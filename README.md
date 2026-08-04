@@ -80,6 +80,7 @@ My Leetcode and Codechef submissions
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
@@ -146,6 +147,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
+| [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2530-maximal-score-after-applying-k-operations) |
