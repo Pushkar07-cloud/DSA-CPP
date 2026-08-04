@@ -82,6 +82,7 @@ My Leetcode and Codechef submissions
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2235-add-two-integers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
