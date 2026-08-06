@@ -86,6 +86,7 @@ My Leetcode and Codechef submissions
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2549-count-distinct-numbers-on-board) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
 ## Two Pointers
@@ -322,4 +323,8 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
+## Enumeration
+|  |
+| ------- |
+| [3345-smallest-divisible-digit-product-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3345-smallest-divisible-digit-product-i) |
 <!---LeetCode Topics End-->
