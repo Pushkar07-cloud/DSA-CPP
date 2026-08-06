@@ -75,6 +75,7 @@ My Leetcode and Codechef submissions
 | [0066-plus-one](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
@@ -220,6 +221,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0258-add-digits) |
 | [0495-teemo-attacking](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0495-teemo-attacking) |
 | [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
@@ -314,6 +316,7 @@ My Leetcode and Codechef submissions
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2413-smallest-even-multiple) |
 ## Combinatorics
 |  |
