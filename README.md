@@ -58,6 +58,7 @@ My Leetcode and Codechef submissions
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
+| [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
@@ -136,6 +137,7 @@ My Leetcode and Codechef submissions
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2974-minimum-number-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2974-minimum-number-game) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -155,6 +157,7 @@ My Leetcode and Codechef submissions
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
 | [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
+| [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
