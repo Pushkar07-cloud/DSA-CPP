@@ -320,6 +320,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
+| [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -341,4 +342,16 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3345-smallest-divisible-digit-product-i) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
