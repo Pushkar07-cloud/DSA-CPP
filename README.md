@@ -57,6 +57,7 @@ My Leetcode and Codechef submissions
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1539-kth-missing-positive-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1929-concatenation-of-array) |
 | [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
@@ -184,6 +185,7 @@ My Leetcode and Codechef submissions
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1539-kth-missing-positive-number) |
 ## Bit Manipulation
 |  |
 | ------- |
