@@ -72,6 +72,7 @@ My Leetcode and Codechef submissions
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3731-find-missing-elements](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3731-find-missing-elements) |
 | [3861-minimum-capacity-box](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3861-minimum-capacity-box) |
+| [3875-construct-uniform-parity-array-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3875-construct-uniform-parity-array-i) |
 ## Math
 |  |
 | ------- |
@@ -96,6 +97,7 @@ My Leetcode and Codechef submissions
 | [3345-smallest-divisible-digit-product-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3536-maximum-product-of-two-digits) |
+| [3875-construct-uniform-parity-array-i](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
 | ------- |
