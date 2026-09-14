@@ -52,6 +52,7 @@ My Leetcode and Codechef submissions
 | [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
 | [1207-unique-number-of-occurrences](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1207-unique-number-of-occurrences) |
 | [1260-shift-2d-grid](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1260-shift-2d-grid) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -87,6 +88,7 @@ My Leetcode and Codechef submissions
 | [0509-fibonacci-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0877-stone-game) |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -139,6 +141,7 @@ My Leetcode and Codechef submissions
 | [0645-set-mismatch](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0645-set-mismatch) |
 | [0905-sort-array-by-parity](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0912-sort-an-array) |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
@@ -159,6 +162,7 @@ My Leetcode and Codechef submissions
 |  |
 | ------- |
 | [0324-wiggle-sort-ii](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0324-wiggle-sort-ii) |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
 | [1323-maximum-69-number](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1323-maximum-69-number) |
 | [1402-reducing-dishes](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/1402-reducing-dishes) |
 | [2126-destroying-asteroids](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/2126-destroying-asteroids) |
@@ -366,4 +370,12 @@ My Leetcode and Codechef submissions
 | [0094-binary-tree-inorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0145-binary-tree-postorder-traversal) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
