@@ -1,5 +1,12 @@
 # DSA-CPP
-My Leetcode and Codechef submissions
+
+A personal archive of **90+ LeetCode and CodeChef Data Structures & Algorithms solutions** written in **C++**, synced automatically via **LeetHub** with problem statements, runtime/memory stats, and topic indexing.
+
+- **Language:** C++
+- **Focus:** Arrays, Two Pointers, Sliding Window, Binary Search, Linked Lists, Trees, Stacks/Queues, Hashing, Sorting, and Math
+- **Structure:** Each folder contains the accepted `.cpp` submission and its problem `README.md`.
+
+> Below is the auto-generated topic index maintained by LeetHub — keep the marker tags intact for automatic updates.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
