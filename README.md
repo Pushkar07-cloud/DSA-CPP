@@ -260,6 +260,7 @@ A personal archive of **90+ LeetCode and CodeChef Data Structures & Algorithms s
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0344-reverse-string) |
@@ -334,6 +335,7 @@ A personal archive of **90+ LeetCode and CodeChef Data Structures & Algorithms s
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0144-binary-tree-preorder-traversal) |
@@ -385,4 +387,8 @@ A personal archive of **90+ LeetCode and CodeChef Data Structures & Algorithms s
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0976-largest-perimeter-triangle) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Pushkar07-cloud/DSA-CPP/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
